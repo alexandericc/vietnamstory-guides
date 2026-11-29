@@ -238,5 +238,11 @@
   "title": "Classic tour in Vietnam",
   "job_id": "VNS-041",
   "summary": "A seven-day travel itinerary detailing cultural landmarks and scenic boat excursions across Ho Chi Minh City, the Mekong Delta, Ninh Binh, and Halong Bay."
+ },
+ {
+  "path": "guides/7-days-magnificent-trip-to-vietnam/",
+  "title": "7 Days Magnificent trip to Vietnam",
+  "job_id": "VNS-042",
+  "summary": "A detailed 7-day travel itinerary covering Ho Chi Minh City, Cu Chi Tunnels, Mekong Delta, Ba Na Hills, Ninh Binh, and Halong Bay with daily schedules."
  }
 ]
